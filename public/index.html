@@ -5,35 +5,81 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CI/CD Lab</title>
   <style>
-    body {
-      font-family: system-ui, sans-serif;
-      background: #14213d;
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .card {
-      background: #fff;
-      padding: 32px 40px;
-      border-radius: 16px;
-      max-width: 600px;
-      border-top: 8px solid #f38020;
-      box-shadow: 0 10px 30px rgba(0,0,0,.12);
-      line-height: 1.7;
-    }
-    h1 {
-      margin-top: 0;
-      color: #14213d;
-    }
-    .tag {
-      display: inline-block;
-      background: #14213d;
-      color: #fff;
-      padding: 2px 10px;
-      border-radius: 99px;
-    }
+   :root {
+  --bg-deep: #0b1220;
+  --bg-mid: #14213d;
+  --surface: #182236;
+  --surface-raised: #1e2a42;
+  --border: rgba(255, 255, 255, 0.08);
+  --text-primary: #e8edf7;
+  --text-muted: #9aa8c0;
+  --accent: #f38020;
+  --accent-soft: rgba(243, 128, 32, 0.15);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at 20% 0%, #1f2f52 0%, transparent 45%),
+    radial-gradient(circle at 100% 100%, #0e1a30 0%, transparent 50%),
+    var(--bg-deep);
+  color: var(--text-primary);
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.card {
+  background: linear-gradient(180deg, var(--surface-raised), var(--surface));
+  padding: 40px 44px;
+  border-radius: 20px;
+  max-width: 600px;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-top: 6px solid var(--accent);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.04) inset,
+    0 24px 60px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(243, 128, 32, 0.06);
+  line-height: 1.75;
+}
+
+h1 {
+  margin-top: 0;
+  color: #ffffff;
+  font-size: 1.6rem;
+  letter-spacing: -0.02em;
+}
+
+p {
+  color: var(--text-muted);
+}
+
+.tag {
+  display: inline-block;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(243, 128, 32, 0.35);
+  padding: 3px 12px;
+  border-radius: 99px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+a:hover { border-color: var(--accent); }
   </style>
 </head>
 <body>
